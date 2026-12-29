@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA | Streetwear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <a href="#home" class="logo">NOVA<span>.</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#collections">Collections</a>
+    </nav>
+
+    <div class="nav-actions">
+
+        <button class="wishlist-nav" id="openWishlist">
+            ♡ WISHLIST (<span id="wishlistCount">0</span>)
+        </button>
+
+        <button class="cart-button" id="openCart">
+            BAG (<span id="cartCount">0</span>)
+        </button>
+
+    </div>
+
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">NEW SEASON / 2026</p>
+
+        <h1>
+            WEAR YOUR<br>
+            <span>OWN STYLE.</span>
+        </h1>
+
+        <p>Discover the new generation of streetwear.</p>
+
+        <a href="#shop" class="main-button">SHOP NOW ↗</a>
+
+    </div>
+
+</section>
+
+<!-- COLLECTIONS -->
+<section class="collections" id="collections">
+
+    <p class="eyebrow">EXPLORE NOVA</p>
+
+    <h2>OUR COLLECTIONS</h2>
+
+    <div class="collection-grid">
+
+        <div class="collection-card">
+            <h3>ESSENTIALS</h3>
+            <p>Everyday streetwear.</p>
+        </div>
+
+        <div class="collection-card">
+            <h3>OVERSIZED</h3>
+            <p>Comfort meets style.</p>
+        </div>
+
+        <div class="collection-card">
+            <h3>URBAN STYLE</h3>
+            <p>Express yourself.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SHOP -->
+<section class="shop" id="shop">
+
+    <div class="section-heading">
+
+        <div>
+            <p class="eyebrow">OUR PRODUCTS</p>
+            <h2>FEATURED ITEMS</h2>
+        </div>
+
+    </div>
+
+    <!-- SEARCH AND FILTER -->
+    <div class="shop-controls">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+        >
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="shirts">T-Shirts</option>
+            <option value="hoodies">Hoodies</option>
+            <option value="pants">Pants</option>
+            <option value="jackets">Jackets</option>
+        </select>
+
+        <select id="sortProducts">
+            <option value="default">Default Sorting</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+        </select>
+
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="products-grid" id="productsGrid">
+
+        <!-- PRODUCT 1 -->
+        <article class="product-card">
+
+            <div class="product-image">
+                <img
+                    src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80"
+                    alt="Oversized T-Shirt"
+                >
+            </div>
+
+            <div class="product-info">
+
+                <h3>Oversized T-Shirt</h3>
+
+                <p>$35.00</p>
+
+                <button class="add-btn" data-id="1">
+                    ADD +
+                </button>
+
+                <button class="view-details" data-id="1">
+                    VIEW DETAILS ↗
+                </button>
+
+                <button class="wishlist-btn" data-id="1">
+                    ♡ ADD TO WISHLIST
+                </button>
+
+            </div>
+
+        </article>
+
+        <!-- PRODUCT 2 -->
+        <article class="product-card">
+
+            <div class="product-image">
+                <img
+                    src="https://images.unsplash.com/photo-1710182240446-8ae8c223e135?auto=format&fit=crop&w=700&q=80"
+                    alt="Black Hoodie"
+                >
+            </div>
+
+            <div class="product-info">
+
+                <h3>Black Hoodie</h3>
+
+                <p>$65.00</p>
+
+                <button class="add-btn" data-id="2">
+                    ADD +
+                </button>
+
+                <button class="view-details" data-id="2">
+                    VIEW DETAILS ↗
+                </button>
+
+                <button class="wishlist-btn" data-id="2">
+                    ♡ ADD TO WISHLIST
+                </button>
+
+            </div>
+
+        </article>
+
+        <!-- PRODUCT 3 -->
+        <article class="product-card">
+
+            <div class="product-image">
+                <img
+                    src="https://blacktailor.com/cdn/shop/files/X100BlackVadim1_deb43cbc-29dd-4080-9ae7-abbceb20475e.jpg?v=1780099324&width=1000"
+                    alt="Cargo Pants"
+                >
+            </div>
+
+            <div class="product-info">
+
+                <h3>Cargo Pants</h3>
+
+                <p>$55.00</p>
+
+                <button class="add-btn" data-id="3">
+                    ADD +
+                </button>
+
+                <button class="view-details" data-id="3">
+                    VIEW DETAILS ↗
+                </button>
+
+                <button class="wishlist-btn" data-id="3">
+                    ♡ ADD TO WISHLIST
+                </button>
+
+            </div>
+
+        </article>
+
+        <!-- PRODUCT 4 -->
+        <article class="product-card">
+
+            <div class="product-image">
+                <img
+                    src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=80"
+                    alt="Streetwear Jacket"
+                >
+            </div>
+
+            <div class="product-info">
+
+                <h3>Streetwear Jacket</h3>
+
+                <p>$89.00</p>
+
+                <button class="add-btn" data-id="4">
+                    ADD +
+                </button>
+
+                <button class="view-details" data-id="4">
+                    VIEW DETAILS ↗
+                </button>
+
+                <button class="wishlist-btn" data-id="4">
+                    ♡ ADD TO WISHLIST
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <p id="noProducts" class="no-products" hidden>
+        No products found.
+    </p>
+
+</section>
+
+<!-- PRODUCT DETAILS MODAL -->
+<div class="product-modal" id="productModal">
+
+    <div class="product-modal-content">
+
+        <button class="close-product" id="closeProduct">
+            ✕
+        </button>
+
+        <div class="details-image">
+            <img id="detailsImage" src="" alt="Product">
+        </div>
+
+        <div class="details-info">
+
+            <p class="eyebrow">NOVA EXCLUSIVE COLLECTION</p>
+
+            <h2 id="detailsName"></h2>
+
+            <h3 id="detailsPrice"></h3>
+
+            <p id="detailsDescription">
+                Premium streetwear collection.
+            </p>
+
+            <div class="size-section">
+
+                <h4>SELECT SIZE</h4>
+
+                <div class="size-options">
+
+                    <button class="size-btn">S</button>
+                    <button class="size-btn active">M</button>
+                    <button class="size-btn">L</button>
+                    <button class="size-btn">XL</button>
+
+                </div>
+
+            </div>
+
+            <div class="quantity-section">
+
+                <h4>QUANTITY</h4>
+
+                <div class="quantity-control">
+
+                    <button id="decreaseQty">−</button>
+
+                    <span id="productQty">1</span>
+
+                    <button id="increaseQty">+</button>
+
+                </div>
+
+            </div>
+
+            <button id="detailsAddCart">
+                ADD TO CART
+            </button>
+
+            <p class="details-note">
+                FREE SHIPPING ON ORDERS OVER $100
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- WISHLIST -->
+<div class="wishlist-overlay" id="wishlistOverlay">
+
+    <div class="wishlist-panel">
+
+        <div class="wishlist-header">
+
+            <h2>MY WISHLIST ♡</h2>
+
+            <button id="closeWishlist">✕</button>
+
+        </div>
+
+        <div id="wishlistItems"></div>
+
+    </div>
+
+</div>
+
+<!-- SHOPPING CART -->
+<div class="cart-overlay" id="cartOverlay">
+
+    <div class="cart-panel">
+
+        <div class="cart-header">
+
+            <h2>YOUR BAG</h2>
+
+            <button id="closeCart">✕</button>
+
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-footer">
+
+            <h3>
+                Total:
+                <span id="cartTotal">$0.00</span>
+            </h3>
+
+            <button id="checkoutBtn">
+                CHECKOUT
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+    <h2>NOVA<span>.</span></h2>
+
+    <p>Wear your own style.</p>
+
+    <p>© 2026 NOVA. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
